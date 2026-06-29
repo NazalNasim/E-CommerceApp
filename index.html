@@ -1,0 +1,380 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopHub — Premium E-Commerce</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">SH</span>
+        <div>
+          <strong>ShopHub</strong>
+          <small>Smart shopping anytime</small>
+        </div>
+      </div>
+
+      <div class="search-panel">
+        <label class="sr-only" for="product-search">Search products</label>
+        <input id="product-search" type="search" placeholder="Search products..." autocomplete="off">
+        <button id="search-clear" title="Clear search">✕</button>
+      </div>
+
+      <nav class="top-actions">
+        <button id="home-btn" class="icon-btn active">🏠</button>
+        <button id="cart-btn" class="icon-btn">🛒<span id="cart-count">0</span></button>
+        <button id="receipt-btn" class="icon-btn">🧾</button>
+        <button id="profile-btn" class="icon-btn">👤</button>
+      </nav>
+    </header>
+
+    <div id="drawer-overlay" class="drawer-overlay hidden"></div>
+    <aside id="side-drawer" class="side-drawer hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <p id="drawer-title">Shopping bag</p>
+          <p id="drawer-subtitle">View your selected items</p>
+        </div>
+        <button id="drawer-close" class="drawer-close" aria-label="Close drawer">✕</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <div class="drawer-total">
+          <span>Subtotal</span>
+          <strong id="drawer-total">$0.00</strong>
+        </div>
+        <button id="drawer-action" class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <main class="shop-layout">
+      <aside class="sidebar">
+        <div class="panel glass-card">
+          <h2>Categories</h2>
+          <div class="category-list" id="category-list">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="electronics">Electronics</button>
+            <button class="category-btn" data-category="clothing">Clothing</button>
+            <button class="category-btn" data-category="shoes">Shoes</button>
+            <button class="category-btn" data-category="accessories">Accessories</button>
+            <button class="category-btn" data-category="home">Home</button>
+            <button class="category-btn" data-category="books">Books</button>
+          </div>
+        </div>
+
+        <div class="panel stats-card">
+          <h3>Quick stats</h3>
+          <div class="stat-row">
+            <span>Products</span><strong>18</strong>
+          </div>
+          <div class="stat-row">
+            <span>Inventory</span><strong>642</strong>
+          </div>
+          <div class="stat-row">
+            <span>Best seller</span><strong>Wireless Headphones</strong>
+          </div>
+        </div>
+      </aside>
+
+      <section class="store-content">
+        <div class="hero-card glass-card hero-banner">
+          <div>
+            <p class="eyebrow">E-COMMERCE STORE</p>
+            <h1>ShopHub — premium products with cinematic motion.</h1>
+            <p>Discover trending gear, smart deals, and a faster shopping experience. Smooth scroll animation, intuitive filters, and polished product reveal make it feel premium.</p>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-chip">Free delivery</div>
+            <div class="hero-chip">24/7 support</div>
+            <div class="hero-chip">Secure checkout</div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card reveal-card" data-category="electronics">
+            <div class="product-badge">Featured</div>
+            <div class="product-media"></div>
+            <div class="product-body">
+              <h3>Wireless Headphones</h3>
+              <p>Immersive sound with noise cancellation and premium comfort.</p>
+              <div class="price-row">
+                <strong>$59.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="electronics">
+            <div class="product-media product-watch"></div>
+            <div class="product-body">
+              <h3>Smart Watch</h3>
+              <p>Track fitness, manage notifications and personalize your display.</p>
+              <div class="price-row">
+                <strong>$89.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="accessories">
+            <div class="product-media product-pack"></div>
+            <div class="product-body">
+              <h3>Backpack</h3>
+              <p>Minimal design, weather-resistant nylon and ergonomic support.</p>
+              <div class="price-row">
+                <strong>$49.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="shoes">
+            <div class="product-media product-shoes"></div>
+            <div class="product-body">
+              <h3>Sneakers</h3>
+              <p>Responsive cushioning, sleek silhouette, ready for every day.</p>
+              <div class="price-row">
+                <strong>$69.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="electronics">
+            <div class="product-media product-camera"></div>
+            <div class="product-body">
+              <h3>Camera</h3>
+              <p>Sharp autofocus, cinematic color and ultra-fast shooting mode.</p>
+              <div class="price-row">
+                <strong>$499.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="electronics">
+            <div class="product-media product-mouse"></div>
+            <div class="product-body">
+              <h3>Gaming Mouse</h3>
+              <p>Ergonomic precision, customizable buttons, and dynamic lighting.</p>
+              <div class="price-row">
+                <strong>$29.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="electronics">
+            <div class="product-media product-keyboard"></div>
+            <div class="product-body">
+              <h3>Mechanical Keyboard</h3>
+              <p>Responsive switches, sturdy frame and premium keycaps for speed.</p>
+              <div class="price-row">
+                <strong>$79.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="clothing">
+            <div class="product-media product-hoodie"></div>
+            <div class="product-body">
+              <h3>Hoodie</h3>
+              <p>Soft fleece, relaxed fit and street-ready detailing.</p>
+              <div class="price-row">
+                <strong>$39.99</strong>
+                <button class="add-btn">Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="features-panel glass-card reveal-card">
+          <h2>Features</h2>
+          <div class="feature-grid">
+            <div><span>✔</span> Product Grid</div>
+            <div><span>✔</span> Remove from Cart</div>
+            <div><span>✔</span> Checkout Page (UI)</div>
+            <div><span>✔</span> Search & Filter</div>
+            <div><span>✔</span> Quantity Controls</div>
+            <div><span>✔</span> Dark Mode</div>
+            <div><span>✔</span> Add to Cart</div>
+            <div><span>✔</span> Wishlist</div>
+            <div><span>✔</span> Responsive Design</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const products = Array.from(document.querySelectorAll('.product-card'));
+    const categoryButtons = document.querySelectorAll('.category-btn');
+    const searchInput = document.getElementById('product-search');
+    const clearSearch = document.getElementById('search-clear');
+    const cartCount = document.getElementById('cart-count');
+
+    // product/filter/cart functions are defined once below (keeps logic consolidated)
+
+    const drawerOverlay = document.getElementById('drawer-overlay');
+    const sideDrawer = document.getElementById('side-drawer');
+    const drawerBody = document.getElementById('drawer-body');
+    const drawerTotal = document.getElementById('drawer-total');
+    const drawerClose = document.getElementById('drawer-close');
+    const drawerAction = document.getElementById('drawer-action');
+    const homeButton = document.getElementById('home-btn');
+    const cartButton = document.getElementById('cart-btn');
+    const receiptButton = document.getElementById('receipt-btn');
+    const profileButton = document.getElementById('profile-btn');
+
+    let cartItems = 0;
+    const cartProducts = [];
+
+    function updateCart() {
+      cartCount.textContent = cartItems;
+      cartCount.classList.toggle('has-items', cartItems > 0);
+      renderDrawer();
+    }
+
+    function formatPrice(value) {
+      return `$${value.toFixed(2)}`;
+    }
+
+    function renderDrawer() {
+      drawerBody.innerHTML = '';
+      if (cartProducts.length === 0) {
+        drawerBody.innerHTML = '<div class="drawer-empty"><p>Your cart is empty.</p><small>Add items to see them here.</small></div>';
+        drawerTotal.textContent = formatPrice(0);
+        drawerAction.textContent = 'Continue shopping';
+        drawerAction.disabled = false;
+        return;
+      }
+
+      cartProducts.forEach((item, index) => {
+        const row = document.createElement('div');
+        row.className = 'drawer-item';
+        row.innerHTML = `
+          <div>
+            <p>${item.name}</p>
+            <small>${item.category} • ${formatPrice(item.price)}</small>
+          </div>
+          <button class="drawer-remove" data-index="${index}">Remove</button>
+        `;
+        drawerBody.appendChild(row);
+      });
+
+      const total = cartProducts.reduce((sum, item) => sum + item.price, 0);
+      drawerTotal.textContent = formatPrice(total);
+      drawerAction.textContent = 'Checkout';
+      drawerAction.disabled = false;
+    }
+
+    function openDrawer() {
+      sideDrawer.classList.remove('hidden');
+      drawerOverlay.classList.remove('hidden');
+      sideDrawer.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeDrawer() {
+      sideDrawer.classList.add('hidden');
+      drawerOverlay.classList.add('hidden');
+      sideDrawer.setAttribute('aria-hidden', 'true');
+    }
+
+    function filterProducts(category = 'all', query = '') {
+      const term = query.trim().toLowerCase();
+      products.forEach((card) => {
+        const matchesCategory = category === 'all' || card.dataset.category === category;
+        const matchesSearch = card.querySelector('h3').textContent.toLowerCase().includes(term);
+        card.classList.toggle('hidden-card', !(matchesCategory && matchesSearch));
+      });
+    }
+
+    categoryButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        categoryButtons.forEach((btn) => btn.classList.remove('active'));
+        button.classList.add('active');
+        filterProducts(button.dataset.category, searchInput.value);
+      });
+    });
+
+    searchInput.addEventListener('input', () => {
+      filterProducts(document.querySelector('.category-btn.active').dataset.category, searchInput.value);
+    });
+
+    clearSearch.addEventListener('click', () => {
+      searchInput.value = '';
+      filterProducts(document.querySelector('.category-btn.active').dataset.category, '');
+    });
+
+    document.querySelectorAll('.add-btn').forEach((button) => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.product-card');
+        const name = card.querySelector('h3').textContent;
+        const priceValue = parseFloat(card.querySelector('strong').textContent.replace('$', ''));
+        const category = card.dataset.category;
+
+        cartProducts.push({ name, price: priceValue, category });
+        cartItems += 1;
+        updateCart();
+        button.textContent = 'Added';
+        button.disabled = true;
+        card.classList.add('selected');
+      });
+    });
+
+    drawerBody.addEventListener('click', (event) => {
+      const removeButton = event.target.closest('.drawer-remove');
+      if (!removeButton) return;
+      const index = Number(removeButton.dataset.index);
+      cartProducts.splice(index, 1);
+      cartItems -= 1;
+      updateCart();
+      if (cartProducts.length === 0) closeDrawer();
+    });
+
+    cartButton.addEventListener('click', () => {
+      renderDrawer();
+      openDrawer();
+    });
+
+    drawerClose.addEventListener('click', closeDrawer);
+    drawerOverlay.addEventListener('click', closeDrawer);
+
+    homeButton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    receiptButton.addEventListener('click', () => {
+      alert('Receipt page coming soon — this is a demo UI.');
+    });
+
+    profileButton.addEventListener('click', () => {
+      alert('Profile UI not available yet. Everything else is interactive.');
+    });
+
+    drawerAction.addEventListener('click', () => {
+      if (cartProducts.length === 0) {
+        closeDrawer();
+        return;
+      }
+      alert('Checkout simulated. Thank you for shopping with ShopHub!');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal-card').forEach((card) => observer.observe(card));
+
+    updateCart();
+  </script>
+</body>
+</html>
